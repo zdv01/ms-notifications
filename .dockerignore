@@ -1,0 +1,17 @@
+.env
+.env.*
+credentials/
+**/credentials/
+*.pickle
+token.pickle
+
+.git/
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+
+node_modules/
+**/node_modules/
+target/
+**/target/
